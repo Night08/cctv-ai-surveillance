@@ -173,7 +173,7 @@ CONFIDENCE = 0.20
 #         Moderate filtering.
 #
 #     0.70
-#         Current setting.
+#         Current settings.
 #
 #     0.80
 #         Allows more overlapping detections.
